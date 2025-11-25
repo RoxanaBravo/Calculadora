@@ -78,6 +78,8 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    //funcion para las operaciones basicas
+
     fun operacion(view: View) {
         var num1 = tv_num1.text.toString()
 
@@ -105,6 +107,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
     }
+    //funcion para las operaciones cientificas
 
     fun operacionCientifica(view: View) {
         val texto = tv_num1.text.toString()
